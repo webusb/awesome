@@ -20,6 +20,7 @@ List of awesome [WebUSB](https://wicg.github.io/webusb) applications, libraries 
 * [BenchFleet Phone Mirror](https://chromewebstore.google.com/detail/benchfleet-phone-mirror-c/hcnjmijkfmhabebacoleiiaeooibaplc) - Chrome extension that mirrors and controls an Android phone over ADB in a browser tab
 * [Droid File Transfer](https://www.droidfiletransfer.com/) - Copy files to and from an Android phone over MTP
 * [ErgoDox EZ Configurator](https://configure.ergodox-ez.com/train) - Configure layouts on your ErgoDox keyboard
+* [EWR WEBUSB](https://ewr-webusb.app/) - Read and reset Epson waste ink pad counters in your browser over WebUSB.
 * [Firia Labs Codespace](https://make.firialabs.com) - Build and upload code to FiriaLabs educational devices
 * [GrapheneOS Web Install](https://grapheneos.org/install/web) - Android-based, security-hardened, privacy focused OS flash tool
 * [Labs16](https://labs16.com/) - Hardware Configuration Tools for Builders and Embedded Developers
@@ -35,7 +36,6 @@ List of awesome [WebUSB](https://wicg.github.io/webusb) applications, libraries 
 * [TI-Nspire CX II Connect](https://education.ti.com/en/products/computer-software/ti-nspire-cx-ii-connect) - Connects a TI-Nspire CX II family graphing calculator to your computer
 * [Vyzor](https://app.vysor.io) - Mirror your Android device to your desktop
 * [Web MiniDisc Pro](https://web.minidisc.wiki/)
-* [EWR WEBUSB](https://ewr-webusb.app/) - Read and reset Epson waste ink pad counters in your browser over WebUSB.
 
 ## Demos
 
