@@ -18,6 +18,7 @@ List of awesome [WebUSB](https://wicg.github.io/webusb) applications, libraries 
 
 * [Android Flash Tool](https://flash.android.com/) - Flash official Android builds to your device
 * [BenchFleet Phone Mirror](https://chromewebstore.google.com/detail/benchfleet-phone-mirror-c/hcnjmijkfmhabebacoleiiaeooibaplc) - Chrome extension that mirrors and controls an Android phone over ADB in a browser tab
+* [ChatFerry](https://chatferry.app/guides/export-all-whatsapp-chats.html) - Export all WhatsApp chats from an Android phone to PDF and TXT over ADB, decrypted locally in the browser (free for 5 chats, then paid)
 * [Droid File Transfer](https://www.droidfiletransfer.com/) - Copy files to and from an Android phone over MTP
 * [ErgoDox EZ Configurator](https://configure.ergodox-ez.com/train) - Configure layouts on your ErgoDox keyboard
 * [EWR WEBUSB](https://ewr-webusb.app/) - Read and reset Epson waste ink pad counters in your browser over WebUSB.
